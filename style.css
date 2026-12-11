@@ -1,0 +1,90 @@
+html {
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+body {
+  background-image: url('FFond.avif');
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0;
+}
+footer{
+  display: flex;
+}
+
+header {
+  color: rgb(60, 255, 0);
+  text-shadow: 1px 1px 2px black;
+  font-size: 110px;
+  background-image: url('fond_text.png');
+  background-repeat: no-repeat;
+  background-position: center 130px;
+  background-size: 2000px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  font-family: "Nabla", system-ui;
+}
+
+h2 {
+  font-size: 37px;
+}
+
+h3 {
+  font-size: 27px;
+}
+
+main {
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0.6);
+  font-family: "New Rocker", system-ui;
+  max-width: 1000px;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap-reverse;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+footer{
+  display: flex;
+}
+
+.pave{
+font-size: 47px;
+}
+
+.button1{
+  background-image: url('quiz.jpg');
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+.button2{
+  background-image: url('eau.webp');
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+
+.nabla-<uniquifier> {
+  font-family: "Nabla", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "EDPT" 100,
+    "EHLT" 12;
+}
+
+.new-rocker-regular {
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
